@@ -23,7 +23,7 @@ Built in Termux, **ai-classy** is a high-integrity orchestration layer for Model
    ```
 
 ## ⚖️ Regulatory Compliance
-This project is compliant with Colorado SB 24-205. See [TRANSPARENCY.md](./TRANSPARENCY.md) for full disclosures.
+This project is compliant with Colorado SB 26-189. See [TRANSPARENCY.md](./TRANSPARENCY.md) for full disclosures.
 
 ---
 *Developed by Jess Burnett | 2026*
