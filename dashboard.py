@@ -1,5 +1,6 @@
 from flask import Flask, render_template_string
 import base64, json
+import os
 from shield import AiClassifiedShield
 
 app = Flask(__name__)
@@ -151,4 +152,6 @@ def governance():
     return render_template_string(GOV_HTML)
 
 if __name__ == '__main__':
-    app.run(port=8080, host='0.0.0.0')
+    # Loopback by default so other devices on the network can't reach the dashboard.
+    # Set AI_CLASSY_HOST to listen elsewhere on purpose (the Docker image sets 0.0.0.0).
+    app.run(port=8080, host=os.environ.get('AI_CLASSY_HOST', '127.0.0.1'))

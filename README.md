@@ -21,6 +21,7 @@ Built in Termux, **ai-classy** is a high-integrity orchestration layer for Model
    ```bash
    python dashboard.py
    ```
+   It listens on `127.0.0.1:8080` only. To open it to your network on purpose, set `AI_CLASSY_HOST`.
 
 ## ⚖️ Regulatory Compliance
 This project is compliant with Colorado SB 26-189. See [TRANSPARENCY.md](./TRANSPARENCY.md) for full disclosures.
